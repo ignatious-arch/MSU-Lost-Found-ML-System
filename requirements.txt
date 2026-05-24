@@ -1,0 +1,46 @@
+# ── Core Python & Web Framework ──────────────────────────────────────────────
+flask
+flask-sqlalchemy
+flask-login
+flask-mail
+werkzeug
+
+# ── Database ──────────────────────────────────────────────────────────────────
+pymysql
+cryptography
+sqlalchemy
+
+# ── Machine Learning & NLP ────────────────────────────────────────────────────
+torch
+torchvision
+transformers
+sentence-transformers
+scikit-learn
+scipy
+nltk
+
+# ── Computer Vision ───────────────────────────────────────────────────────────
+tensorflow
+opencv-python
+Pillow
+
+# ── Data Processing ───────────────────────────────────────────────────────────
+numpy
+pandas
+pyyaml
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib
+seaborn
+
+# ── Jupyter & Notebooks ───────────────────────────────────────────────────────
+jupyter
+ipykernel
+jupyterlab
+notebook
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+pickle5
+requests
+tqdm
+colorama

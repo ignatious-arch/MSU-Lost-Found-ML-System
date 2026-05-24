@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard — MSU Lost & Found{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Admin Dashboard</h1>
+    <p>Manage all lost and found items, matches, and claims.</p>
+</div>
+
+<!-- Stats -->
+<div class="grid-4" style="margin-bottom:30px;">
+    <div class="stat-card">
+        <div class="number">{{ total_users }}</div>
+        <div class="label">Registered Users</div>
+    </div>
+    <div class="stat-card">
+        <div class="number">{{ total_lost }}</div>
+        <div class="label">Lost Items Reported</div>
+    </div>
+    <div class="stat-card">
+        <div class="number">{{ total_found }}</div>
+        <div class="label">Found Items Reported</div>
+    </div>
+    <div class="stat-card">
+        <div class="number">{{ total_matches }}</div>
+        <div class="label">Total Matches</div>
+    </div>
+</div>
+
+<!-- Quick Action -->
+<div style="margin-bottom:24px;">
+    <a href="/report_found" class="btn btn-gold">+ Report Found Item</a>
+</div>
+
+<!-- Recent Lost Item Reports -->
+<div class="card">
+    <div class="card-title">Recent Lost Item Reports (Student Details)</div>
+    {% if recent_lost %}
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Student ID</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Location</th>
+                <th>Date Lost</th>
+                <th>Status</th>
+                <th>Image</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in recent_lost %}
+            <tr>
+                <td><strong>{{ item.full_name }}</strong></td>
+                <td>{{ item.student_id or 'N/A' }}</td>
+                <td>{{ item.email }}</td>
+                <td>{{ item.phone or 'N/A' }}</td>
+                <td><strong>{{ item.item_name }}</strong></td>
+                <td>{{ item.category }}</td>
+                <td style="max-width:200px;"><small>{{ item.description[:80] }}...</small></td>
+                <td>{{ item.location_lost or 'N/A' }}</td>
+                <td>{{ item.date_lost or 'N/A' }}</td>
+                <td>
+                    <span class="badge badge-{{ 'success' if item.status == 'matched' else 'warning' if item.status == 'unmatched' else 'info' }}">
+                        {{ item.status.title() }}
+                    </span>
+                </td>
+                <td>
+                    {% if item.image_path %}
+                    <a href="/uploaded/{{ item.image_path }}" target="_blank">
+                        <img src="/uploaded/{{ item.image_path }}"
+                             style="width:50px; height:50px; object-fit:cover; border-radius:6px;">
+                    </a>
+                    {% else %}
+                    <small style="color:#888;">No image</small>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <div style="text-align:center; padding:40px; color:#666;">
+        <div style="font-size:3rem; margin-bottom:12px;">📋</div>
+        <p>No lost item reports yet.</p>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Pending Claims -->
+<div class="card">
+    <div class="card-title">Pending Claims ({{ pending_claims|length }})</div>
+    {% if pending_claims %}
+    <table>
+        <thead>
+            <tr>
+                <th>Claimant</th>
+                <th>Email</th>
+                <th>Lost Item</th>
+                <th>Found Item</th>
+                <th>Proof Details</th>
+                <th>Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for claim in pending_claims %}
+            <tr>
+                <td><strong>{{ claim.full_name }}</strong></td>
+                <td>{{ claim.email }}</td>
+                <td>{{ claim.lost_name }}</td>
+                <td>{{ claim.found_name }}</td>
+                <td style="max-width:200px;">
+                    <small>{{ claim.proof_details[:80] if claim.proof_details else 'N/A' }}...</small>
+                </td>
+                <td>{{ claim.created_at.strftime('%d %b %Y') if claim.created_at else 'N/A' }}</td>
+                <td>
+                    <a href="/admin/claim/{{ claim.id }}/approve"
+                       class="btn btn-sm btn-success"
+                       onclick="return confirm('Approve this claim?')">Approve</a>
+                    &nbsp;
+                    <a href="/admin/claim/{{ claim.id }}/reject"
+                       class="btn btn-sm btn-danger"
+                       onclick="return confirm('Reject this claim?')">Reject</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <div style="text-align:center; padding:40px; color:#666;">
+        <div style="font-size:3rem; margin-bottom:12px;">✅</div>
+        <p>No pending claims at the moment.</p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

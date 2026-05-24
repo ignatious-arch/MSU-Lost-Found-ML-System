@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — MSU Lost & Found{% endblock %}
+{% block content %}
+
+<div class="page-header">
+    <h1>Welcome, {{ session.user_name }}! 👋</h1>
+    <p>Manage your lost and found item reports from your dashboard.</p>
+</div>
+
+<!-- Stats -->
+<div class="grid-4" style="margin-bottom:30px;">
+    <div class="stat-card">
+        <div class="number">{{ lost_count }}</div>
+        <div class="label">Lost Items Reported</div>
+    </div>
+    <div class="stat-card">
+        <div class="number">{{ found_count }}</div>
+        <div class="label">Found Items Reported</div>
+    </div>
+    <div class="stat-card">
+        <div class="number">{{ recent_matches|length }}</div>
+        <div class="label">Recent Matches</div>
+    </div>
+    {% if session.role == 'admin' %}
+    <div class="stat-card">
+        <div class="number">94.4%</div>
+        <div class="label">System Accuracy</div>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Quick Actions -->
+<div class="grid-2" style="margin-bottom:30px;">
+    <div class="card" style="text-align:center; border-top: 4px solid var(--danger);">
+        <div style="font-size:3rem; margin-bottom:12px;">😔</div>
+        <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin-bottom:10px;">Lost Something?</h3>
+        <p style="color:#666; margin-bottom:20px; font-size:0.9rem;">Report your lost item and our AI will search for a match instantly.</p>
+        <a href="/report_lost" class="btn btn-primary">Report Lost Item</a>
+    </div>
+    <div class="card" style="text-align:center; border-top: 4px solid var(--success);">
+        <div style="font-size:3rem; margin-bottom:12px;">😊</div>
+        <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin-bottom:10px;">Found Something?</h3>
+        <p style="color:#666; margin-bottom:20px; font-size:0.9rem;">Report a found item and help reunite it with its owner.</p>
+        <a href="/report_found" class="btn btn-gold">Report Found Item</a>
+    </div>
+</div>
+
+<!-- Recent Matches -->
+<div class="card">
+    <div class="card-title">Recent Matches</div>
+    {% if recent_matches %}
+    <table>
+        <thead>
+            <tr>
+                <th>Lost Item</th>
+                <th>Found Item</th>
+                <th>Match Score</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for match in recent_matches %}
+            <tr>
+                <td><strong>{{ match.lost_name }}</strong></td>
+                <td><strong>{{ match.found_name }}</strong></td>
+                <td>
+                    <strong style="color:var(--success);">
+                        {{ "%.1f"|format(match.hybrid_score * 100) }}%
+                    </strong>
+                </td>
+                <td>
+                    <span class="badge badge-{{ 'success' if match.status == 'confirmed' else 'warning' if match.status == 'pending' else 'danger' }}">
+                        {{ match.status.title() }}
+                    </span>
+                </td>
+                <td>{{ match.matched_at.strftime('%d %b %Y') if match.matched_at else 'N/A' }}</td>
+                <td>
+                    <a href="/claim/{{ match.id }}" class="btn btn-sm btn-gold">Claim</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <div style="text-align:center; padding:40px; color:#666;">
+        <div style="font-size:3rem; margin-bottom:12px;">🔍</div>
+        <p>No matches found yet. Report a lost or found item to get started!</p>
+    </div>
+    {% endif %}
+    <div style="margin-top:16px;">
+        <a href="/matches" class="btn btn-primary btn-sm">View All Matches</a>
+    </div>
+</div>
+{% endblock %}

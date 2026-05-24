@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Report Found Item — MSU Lost & Found{% endblock %}
+{% block content %}
+<div style="max-width:680px; margin:0 auto;">
+    <div class="page-header">
+        <h1>Report a Found Item</h1>
+        <p>Found something? Report it here and help reunite it with its owner.</p>
+    </div>
+    <div class="card">
+        <form method="POST" enctype="multipart/form-data" id="foundForm" novalidate>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Item Name</label>
+                    <input type="text" name="item_name" id="f_item_name" class="form-control" placeholder="e.g. Blue Water Bottle" required>
+                    <small id="f_item_name_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please enter the item name.</small>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select name="category" id="f_category" class="form-control" required>
+                        <option value="">-- Select Category --</option>
+                        <option value="backpack">Backpack</option>
+                        <option value="wallet">Wallet</option>
+                        <option value="phone">Phone</option>
+                        <option value="laptop">Laptop</option>
+                        <option value="earphones">Earphones</option>
+                        <option value="wrist_watch">Wrist Watch</option>
+                        <option value="sneakers">Sneakers</option>
+                        <option value="water_bottle">Water Bottle</option>
+                        <option value="suitcase">Suitcase</option>
+                        <option value="cup">Cup</option>
+                        <option value="comb">Comb</option>
+                        <option value="rugby_ball">Rugby Ball</option>
+                        <option value="rugby_boots">Rugby Boots</option>
+                        <option value="soccer_ball">Soccer Ball</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <small id="f_category_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please select a category.</small>
+                </div>
+            </div>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Colour</label>
+                    <input type="text" name="colour" id="f_colour" class="form-control" placeholder="e.g. Blue, Red" required>
+                    <small id="f_colour_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please enter the colour of the item.</small>
+                </div>
+                <div class="form-group">
+                    <label>Date Found</label>
+                    <input type="date" name="date_found" id="f_date" class="form-control" required>
+                    <small id="f_date_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please select the date you found the item.</small>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Location Found</label>
+                <input type="text" name="location_found" id="f_location" class="form-control" placeholder="e.g. Cafeteria, Sports Complex" required>
+                <small id="f_location_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please enter where you found the item.</small>
+            </div>
+            <div class="form-group">
+                <label>Description</label>
+                <textarea name="description" id="f_description" class="form-control" rows="4"
+                    placeholder="Describe the found item in detail — colour, brand, condition, any unique features..." required></textarea>
+                <small id="f_description_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Please provide a description of at least 10 characters.</small>
+            </div>
+            <div class="form-group">
+                <label>Upload Image (optional but recommended)</label>
+                <input type="file" name="image" id="f_image" class="form-control" accept=".jpg,.jpeg,.png">
+                <small id="f_image_err" style="color:#E74C3C;font-size:0.8rem;display:none;">Only JPG, JPEG, and PNG files are allowed.</small>
+                <small style="color:#888;font-size:0.8rem;">Supported formats: JPG, JPEG, PNG. Max size: 16MB</small>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width:100%;">🤝 Report Found Item</button>
+        </form>
+    </div>
+</div>
+<script>
+document.getElementById('foundForm').addEventListener('submit', function(e) {
+    let valid = true;
+
+    const check = (id, errId, condition) => {
+        const el = document.getElementById(id);
+        const err = document.getElementById(errId);
+        if (condition) { err.style.display='block'; el.style.borderColor='#E74C3C'; valid=false; }
+        else { err.style.display='none'; el.style.borderColor='#2ECC71'; }
+    };
+
+    check('f_item_name',  'f_item_name_err',  document.getElementById('f_item_name').value.trim() === '');
+    check('f_category',   'f_category_err',   document.getElementById('f_category').value === '');
+    check('f_colour',     'f_colour_err',     document.getElementById('f_colour').value.trim() === '');
+    check('f_date',       'f_date_err',       document.getElementById('f_date').value === '');
+    check('f_location',   'f_location_err',   document.getElementById('f_location').value.trim() === '');
+    check('f_description','f_description_err',document.getElementById('f_description').value.trim().length < 10);
+
+    const imageInput = document.getElementById('f_image');
+    const imageErr = document.getElementById('f_image_err');
+    if (imageInput.files.length > 0) {
+        const fileName = imageInput.files[0].name.toLowerCase();
+        if (!fileName.endsWith('.jpg') && !fileName.endsWith('.jpeg') && !fileName.endsWith('.png')) {
+            imageErr.style.display = 'block';
+            imageInput.style.borderColor = '#E74C3C';
+            valid = false;
+        } else {
+            imageErr.style.display = 'none';
+            imageInput.style.borderColor = '#2ECC71';
+        }
+    }
+
+    if (!valid) e.preventDefault();
+});
+</script>
+{% endblock %}

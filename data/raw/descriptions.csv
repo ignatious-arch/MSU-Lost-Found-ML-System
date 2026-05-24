@@ -1,0 +1,173 @@
+item_id,item_name,description,category,status,date_reported,image_path,label
+1,Backpack,A small brown backpack with multiple pockets and a Puma logo on the front.,backpack,lost,2025-01-10,data/raw/images/lost/lost_backpack_01.jpg,0
+2,Backpack,A large pink school backpack with side mesh pockets for water bottles.,backpack,lost,2025-04-20,data/raw/images/lost/lost_backpack_010.jpg,0
+3,Backpack,A Nike backpack in grey with a padded laptop sleeve inside.,backpack,lost,2025-05-14,data/raw/images/lost/lost_backpack_02.jpg,0
+4,Backpack,A large white backpack with multiple pockets and a Apple logo on the front.,backpack,lost,2025-05-07,data/raw/images/lost/lost_backpack_03.jpg,0
+5,Backpack,A medium orange backpack with multiple pockets and a Apple logo on the front.,backpack,lost,2025-08-25,data/raw/images/lost/lost_backpack_04.jpg,0
+6,Backpack,A worn black backpack with a side zipper pocket and adjustable shoulder straps.,backpack,lost,2025-08-21,data/raw/images/lost/lost_backpack_05.jpg,0
+7,Backpack,A medium navy backpack with multiple pockets and a Nike logo on the front.,backpack,lost,2025-03-10,data/raw/images/lost/lost_backpack_06.jpg,0
+8,Backpack,A medium white backpack with multiple pockets and a Lenovo logo on the front.,backpack,lost,2025-05-23,data/raw/images/lost/lost_backpack_07.jpg,0
+9,Backpack,A Nike backpack in orange with a padded laptop sleeve inside.,backpack,lost,2025-04-05,data/raw/images/lost/lost_backpack_08.jpg,0
+10,Backpack,"A black backpack with thin straps and a small main compartment, suitable for carrying books.",backpack,lost,2025-09-20,data/raw/images/lost/lost_backpack_09.jpg,0
+11,Comb,A brown wide-tooth comb with a protective carry case.,comb,lost,2025-03-13,data/raw/images/lost/lost_comb_01.jpg,0
+12,Comb,"A small black comb used for hair grooming, slightly bent on one side.",comb,lost,2025-05-14,data/raw/images/lost/lost_comb_02.jpg,0
+13,Comb,A white wide-tooth comb with a protective carry case.,comb,lost,2025-04-26,data/raw/images/lost/lost_comb_03.jpg,0
+14,Comb,A black plastic comb with fine teeth and a long handle.,comb,lost,2025-09-28,data/raw/images/lost/lost_comb_04.jpg,0
+15,Comb,"A large pink comb used for hair grooming, slightly bent on one side.",comb,lost,2025-02-26,data/raw/images/lost/lost_comb_05.jpg,0
+16,Cup,A grey mug with a hairline crack on the handle and Huawei branding.,cup,lost,2025-09-27,data/raw/images/lost/lost_cup_01.jpg,0
+17,Cup,A white ceramic cup with a Nike logo printed on the side.,cup,lost,2025-09-15,data/raw/images/lost/lost_cup_010.jpg,0
+18,Cup,A white stainless steel travel cup with a screw-on lid and handle.,cup,lost,2025-02-14,data/raw/images/lost/lost_cup_011.jpg,0
+19,Cup,A black ceramic cup with a Lenovo logo printed on the side.,cup,lost,2025-02-19,data/raw/images/lost/lost_cup_012.jpg,0
+20,Cup,A black stainless steel travel cup with a screw-on lid and handle.,cup,lost,2025-08-05,data/raw/images/lost/lost_cup_02.jpg,0
+21,Cup,A medium grey reusable cup found near the university cafeteria.,cup,lost,2025-05-04,data/raw/images/lost/lost_cup_03.jpg,0
+22,Cup,A grey stainless steel travel cup with a screw-on lid and handle.,cup,lost,2025-09-18,data/raw/images/lost/lost_cup_04.jpg,0
+23,Cup,A green mug with a hairline crack on the handle and Reebok branding.,cup,lost,2025-01-28,data/raw/images/lost/lost_cup_05.jpg,0
+24,Cup,A large grey plastic cup with a fitted lid and straw slot.,cup,lost,2025-05-13,data/raw/images/lost/lost_cup_06.jpg,0
+25,Cup,A large white reusable cup found near the university cafeteria.,cup,lost,2025-06-26,data/raw/images/lost/lost_cup_07.jpg,0
+26,Cup,A white ceramic cup with a Adidas logo printed on the side.,cup,lost,2025-08-09,data/raw/images/lost/lost_cup_08.jpg,0
+27,Cup,A white stainless steel travel cup with a screw-on lid and handle.,cup,lost,2025-01-12,data/raw/images/lost/lost_cup_09.jpg,0
+28,Earphones,A set of brown earphones with foam ear tips and slightly tangled wire.,earphones,lost,2025-03-15,data/raw/images/lost/lost_earphones_01.jpg,0
+29,Earphones,A pair of grey in-ear earphones with a 3.5mm jack connector.,earphones,lost,2025-08-07,data/raw/images/lost/lost_earphones_02.jpg,0
+30,Earphones,A Generic pair of black earphones with an inline microphone and volume control.,earphones,lost,2025-09-13,data/raw/images/lost/lost_earphones_03.jpg,0
+31,Earphones,A pair of pink in-ear earphones with a 3.5mm jack connector.,earphones,lost,2025-05-19,data/raw/images/lost/lost_earphones_04.jpg,0
+32,Earphones,A pair of white wired earphones with a Lenovo logo on the earbuds.,earphones,lost,2025-09-08,data/raw/images/lost/lost_earphones_05.jpg,0
+33,Earphones,A pair of white wired earphones with a Generic logo on the earbuds.,earphones,lost,2025-07-28,data/raw/images/lost/lost_earphones_06.jpg,0
+34,Earphones,A pair of white wired earphones with a Nike logo on the earbuds.,earphones,lost,2025-07-26,data/raw/images/lost/lost_earphones_07.jpg,0
+35,Laptop,A thin white laptop with a HP logo and USB-C charging port.,laptop,lost,2025-05-13,data/raw/images/lost/lost_laptop_01.jpg,0
+36,Laptop,A thin white laptop with a HP logo and USB-C charging port.,laptop,lost,2025-03-23,data/raw/images/lost/lost_laptop_02.jpg,0
+37,Phone,A white Apple smartphone with a cracked front screen.,phone,lost,2025-04-22,data/raw/images/lost/lost_phone_01.jpg,0
+38,Phone,A Puma phone enclosed in a brown silicone protective case.,phone,lost,2025-02-12,data/raw/images/lost/lost_phone_02.jpg,0
+39,Phone,A medium inch black phone with a fingerprint scanner on the rear.,phone,lost,2025-08-27,data/raw/images/lost/lost_phone_03.jpg,0
+40,Rugby Ball,A white rugby ball with a slightly deflated feel and mud stains.,rugby_ball,lost,2025-04-28,data/raw/images/lost/lost_rugby_ball_01.jpg,0
+41,Rugby Ball,A large brown match rugby ball with a Adidas brand label.,rugby_ball,lost,2025-09-08,data/raw/images/lost/lost_rugby_ball_02.jpg,0
+42,Rugby Ball,A grey rugby ball with a slightly deflated feel and mud stains.,rugby_ball,lost,2025-07-06,data/raw/images/lost/lost_rugby_ball_03.jpg,0
+43,Rugby Boots,A white pair of rugby boots with one missing stud and mud on the soles.,rugby_boots,lost,2025-05-19,data/raw/images/lost/lost_rugby_boots_01.jpg,0
+44,Rugby Boots,A pair of white Nike rugby boots with reinforced toe cap.,rugby_boots,lost,2025-08-05,data/raw/images/lost/lost_rugby_boots_02.jpg,0
+45,Rugby Boots,A white pair of rugby boots with one missing stud and mud on the soles.,rugby_boots,lost,2025-03-22,data/raw/images/lost/lost_rugby_boots_03.jpg,0
+46,Rugby Boots,A pair of HP white rugby boots size 12 with ankle padding.,rugby_boots,lost,2025-08-15,data/raw/images/lost/lost_rugby_boots_04.jpg,0
+47,Rugby Boots,A pair of Puma white rugby boots size 8 with ankle padding.,rugby_boots,lost,2025-07-01,data/raw/images/lost/lost_rugby_boots_05.jpg,0
+48,Sneakers,A size 11 pair of pink Nike sneakers with a velcro strap and reflective strip.,sneakers,lost,2025-09-28,data/raw/images/lost/lost_sneakers_01.jpg,0
+49,Sneakers,A pair of white canvas sneakers with lace-up front and flat sole.,sneakers,lost,2025-06-23,data/raw/images/lost/lost_sneakers_010.jpg,0
+50,Sneakers,A worn pair of white sneakers with a Puma logo stitched on the side.,sneakers,lost,2025-04-23,data/raw/images/lost/lost_sneakers_011.jpg,0
+51,Sneakers,A worn pair of white sneakers with a Nike logo stitched on the side.,sneakers,lost,2025-05-03,data/raw/images/lost/lost_sneakers_02.jpg,0
+52,Sneakers,A pair of pink Huawei sneakers size 9 with white rubber soles.,sneakers,lost,2025-05-11,data/raw/images/lost/lost_sneakers_03.jpg,0
+53,Sneakers,A Huawei pair of white running sneakers with mesh upper and cushioned insole.,sneakers,lost,2025-01-16,data/raw/images/lost/lost_sneakers_04.jpg,0
+54,Sneakers,A pair of white Huawei sneakers size 9 with white rubber soles.,sneakers,lost,2025-01-19,data/raw/images/lost/lost_sneakers_05.jpg,0
+55,Sneakers,A Puma pair of black running sneakers with mesh upper and cushioned insole.,sneakers,lost,2025-01-23,data/raw/images/lost/lost_sneakers_06.jpg,0
+56,Sneakers,A worn pair of white sneakers with a Reebok logo stitched on the side.,sneakers,lost,2025-03-17,data/raw/images/lost/lost_sneakers_07.jpg,0
+57,Sneakers,A pair of white HP sneakers size 9 with white rubber soles.,sneakers,lost,2025-04-10,data/raw/images/lost/lost_sneakers_08.jpg,0
+58,Sneakers,A Apple pair of white running sneakers with mesh upper and cushioned insole.,sneakers,lost,2025-01-18,data/raw/images/lost/lost_sneakers_09.jpg,0
+59,Soccer Ball,A Puma brown soccer ball slightly deflated with scuff marks.,soccer_ball,lost,2025-03-15,data/raw/images/lost/lost_soccer_ball_01.jpg,0
+60,Soccer Ball,A white match soccer ball with grass stains and worn surface.,soccer_ball,lost,2025-09-04,data/raw/images/lost/lost_soccer_ball_02.jpg,0
+61,Suitcase,A small grey suitcase with a broken retractable handle.,suitcase,lost,2025-03-13,data/raw/images/lost/lost_suitcase_01.jpg,0
+62,Suitcase,A small grey rolling suitcase with a TSA-approved combination lock.,suitcase,lost,2025-01-04,data/raw/images/lost/lost_suitcase_02.jpg,0
+63,Suitcase,A white travel suitcase with a luggage tag and name label attached.,suitcase,lost,2025-02-02,data/raw/images/lost/lost_suitcase_03.jpg,0
+64,Suitcase,A white fabric suitcase with a Lenovo logo tag and two front zip pockets.,suitcase,lost,2025-02-04,data/raw/images/lost/lost_suitcase_04.jpg,0
+65,Suitcase,A large white rolling suitcase with a TSA-approved combination lock.,suitcase,lost,2025-02-12,data/raw/images/lost/lost_suitcase_05.jpg,0
+66,Wallet,A slim grey wallet with a HP logo and visible wear on the edges.,wallet,lost,2025-05-07,data/raw/images/lost/lost_wallet_01.jpg,0
+67,Wallet,A Apple black wallet with a coin zip pocket and embossed logo.,wallet,lost,2025-05-25,data/raw/images/lost/lost_wallet_02.jpg,0
+68,Wallet,A Lenovo white wallet with a coin zip pocket and embossed logo.,wallet,lost,2025-05-16,data/raw/images/lost/lost_wallet_03.jpg,0
+69,Wallet,A small white zip-around wallet with wrist strap attachment.,wallet,lost,2025-03-07,data/raw/images/lost/lost_wallet_04.jpg,0
+70,Wallet,A grey leather bifold wallet with multiple card slots and a note compartment.,wallet,lost,2025-02-06,data/raw/images/lost/lost_wallet_05.jpg,0
+71,Water Bottle,A pink gym water bottle with a Nike logo and minor dents on the side.,water_bottle,lost,2025-04-24,data/raw/images/lost/lost_water_bottle_01.jpg,0
+72,Water Bottle,A Apple grey stainless steel insulated water bottle 500ml capacity.,water_bottle,lost,2025-03-17,data/raw/images/lost/lost_water_bottle_010.jpg,0
+73,Water Bottle,A white plastic water bottle with a flip-top sports lid.,water_bottle,lost,2025-05-27,data/raw/images/lost/lost_water_bottle_02.jpg,0
+74,Water Bottle,A black plastic water bottle with a flip-top sports lid.,water_bottle,lost,2025-06-20,data/raw/images/lost/lost_water_bottle_03.jpg,0
+75,Water Bottle,A grey transparent water bottle with a screw-on cap and measurement markings.,water_bottle,lost,2025-06-25,data/raw/images/lost/lost_water_bottle_04.jpg,0
+76,Water Bottle,A white gym water bottle with a Samsung logo and minor dents on the side.,water_bottle,lost,2025-05-19,data/raw/images/lost/lost_water_bottle_05.jpg,0
+77,Water Bottle,A white plastic water bottle with a flip-top sports lid.,water_bottle,lost,2025-05-19,data/raw/images/lost/lost_water_bottle_06.jpg,0
+78,Water Bottle,A Lenovo white stainless steel insulated water bottle 500ml capacity.,water_bottle,lost,2025-03-01,data/raw/images/lost/lost_water_bottle_07.jpg,0
+79,Water Bottle,A white transparent water bottle with a screw-on cap and measurement markings.,water_bottle,lost,2025-08-01,data/raw/images/lost/lost_water_bottle_08.jpg,0
+80,Water Bottle,A white transparent water bottle with a screw-on cap and measurement markings.,water_bottle,lost,2025-06-16,data/raw/images/lost/lost_water_bottle_09.jpg,0
+81,Wrist Watch,A Generic grey digital watch with a rubber sports strap.,wrist_watch,lost,2025-03-06,data/raw/images/lost/lost_wrist_watch_01.jpg,0
+82,Wrist Watch,A white analog watch with a stainless steel bracelet and Apple logo on the face.,wrist_watch,lost,2025-01-13,data/raw/images/lost/lost_wrist_watch_010.jpg,0
+83,Wrist Watch,A HP white digital watch with a rubber sports strap.,wrist_watch,lost,2025-05-18,data/raw/images/lost/lost_wrist_watch_02.jpg,0
+84,Wrist Watch,A Apple black sports watch with a chronograph and date display.,wrist_watch,lost,2025-09-27,data/raw/images/lost/lost_wrist_watch_03.jpg,0
+85,Wrist Watch,A white watch with a large face and a cracked crystal glass.,wrist_watch,lost,2025-04-13,data/raw/images/lost/lost_wrist_watch_04.jpg,0
+86,Wrist Watch,A brown watch with a large face and a cracked crystal glass.,wrist_watch,lost,2025-01-24,data/raw/images/lost/lost_wrist_watch_05.jpg,0
+87,Wrist Watch,A grey analog watch with a stainless steel bracelet and Adidas logo on the face.,wrist_watch,lost,2025-06-05,data/raw/images/lost/lost_wrist_watch_06.jpg,0
+88,Wrist Watch,A grey wrist watch with a leather strap and classic round face.,wrist_watch,lost,2025-08-18,data/raw/images/lost/lost_wrist_watch_07.jpg,0
+89,Wrist Watch,A grey analog watch with a stainless steel bracelet and Huawei logo on the face.,wrist_watch,lost,2025-08-07,data/raw/images/lost/lost_wrist_watch_08.jpg,0
+90,Wrist Watch,A black wrist watch with a leather strap and classic round face.,wrist_watch,lost,2025-08-22,data/raw/images/lost/lost_wrist_watch_09.jpg,0
+91,Backpack,A large brown school backpack with side mesh pockets for water bottles.,backpack,found,2025-01-05,data/raw/images/found/found_backpack_01.jpg,0
+92,Backpack,A worn grey backpack with a top zipper pocket and thin shoulder straps.,backpack,found,2025-03-25,data/raw/images/found/found_backpack_02.jpg,0
+93,Backpack,A worn white backpack with a top zipper pocket and adjustable shoulder straps.,backpack,found,2025-02-24,data/raw/images/found/found_backpack_03.jpg,0
+94,Backpack,A Lenovo backpack in orange with a padded laptop sleeve inside.,backpack,found,2025-03-24,data/raw/images/found/found_backpack_04.jpg,0
+95,Backpack,A large black school backpack with side mesh pockets for water bottles.,backpack,found,2025-09-16,data/raw/images/found/found_backpack_05.jpg,0
+96,Backpack,"A navy backpack with adjustable straps and a large main compartment, suitable for carrying books.",backpack,found,2025-01-15,data/raw/images/found/found_backpack_06.jpg,0
+97,Backpack,A worn white backpack with a side zipper pocket and wide shoulder straps.,backpack,found,2025-03-19,data/raw/images/found/found_backpack_07.jpg,0
+98,Backpack,A Huawei backpack in orange with a padded laptop sleeve inside.,backpack,found,2025-09-21,data/raw/images/found/found_backpack_08.jpg,0
+99,Cup,A grey mug with a hairline crack on the handle and Puma branding.,cup,found,2025-03-14,data/raw/images/found/found_cup_01.jpg,0
+100,Cup,A white stainless steel travel cup with a screw-on lid and handle.,cup,found,2025-07-17,data/raw/images/found/found_cup_010.jpg,0
+101,Cup,A medium white reusable cup found near the university cafeteria.,cup,found,2025-08-21,data/raw/images/found/found_cup_011.jpg,0
+102,Cup,A black stainless steel travel cup with a screw-on lid and handle.,cup,found,2025-02-07,data/raw/images/found/found_cup_012.jpg,0
+103,Cup,A large black reusable cup found near the university cafeteria.,cup,found,2025-03-24,data/raw/images/found/found_cup_02.jpg,0
+104,Cup,A grey mug with a hairline crack on the handle and Reebok branding.,cup,found,2025-02-11,data/raw/images/found/found_cup_03.jpg,0
+105,Cup,A large grey reusable cup found near the university cafeteria.,cup,found,2025-05-16,data/raw/images/found/found_cup_04.jpg,0
+106,Cup,A small green reusable cup found near the university cafeteria.,cup,found,2025-04-27,data/raw/images/found/found_cup_05.jpg,0
+107,Cup,A grey mug with a hairline crack on the handle and Samsung branding.,cup,found,2025-08-03,data/raw/images/found/found_cup_06.jpg,0
+108,Cup,A white ceramic cup with a Puma logo printed on the side.,cup,found,2025-02-07,data/raw/images/found/found_cup_07.jpg,0
+109,Cup,A large white reusable cup found near the university cafeteria.,cup,found,2025-05-12,data/raw/images/found/found_cup_08.jpg,0
+110,Cup,A large white plastic cup with a fitted lid and straw slot.,cup,found,2025-01-25,data/raw/images/found/found_cup_09.jpg,0
+111,Earphones,A set of brown earphones with foam ear tips and slightly tangled wire.,earphones,found,2025-01-03,data/raw/images/found/found_earphones_01.jpg,0
+112,Earphones,A pair of grey wired earphones with a Apple logo on the earbuds.,earphones,found,2025-02-13,data/raw/images/found/found_earphones_02.jpg,0
+113,Earphones,A pair of black in-ear earphones with a 3.5mm jack connector.,earphones,found,2025-05-16,data/raw/images/found/found_earphones_03.jpg,0
+114,Earphones,A Adidas pair of pink earphones with an inline microphone and volume control.,earphones,found,2025-06-10,data/raw/images/found/found_earphones_04.jpg,0
+115,Earphones,A set of white earphones with foam ear tips and slightly tangled wire.,earphones,found,2025-06-21,data/raw/images/found/found_earphones_05.jpg,0
+116,Earphones,A pair of white wired earphones with a Reebok logo on the earbuds.,earphones,found,2025-09-28,data/raw/images/found/found_earphones_06.jpg,0
+117,Earphones,A pair of white Bluetooth earphones with a magnetic charging case.,earphones,found,2025-02-20,data/raw/images/found/found_earphones_07.jpg,0
+118,Laptop,A white Reebok laptop with a small inch widescreen display.,laptop,found,2025-04-18,data/raw/images/found/found_laptop_01.jpg,0
+119,Laptop,A white Nike laptop with a large inch widescreen display.,laptop,found,2025-06-02,data/raw/images/found/found_laptop_02.jpg,0
+120,Phone,A Puma white phone with a damaged charging port and scratched back.,phone,found,2025-07-05,data/raw/images/found/found_phone_01.jpg,0
+121,Phone,A brown Puma smartphone with a cracked front screen.,phone,found,2025-04-18,data/raw/images/found/found_phone_02.jpg,0
+122,Phone,A black Samsung smartphone with a cracked front screen.,phone,found,2025-04-20,data/raw/images/found/found_phone_03.jpg,0
+123,Rugby Ball,A large white match rugby ball with a Lenovo brand label.,rugby_ball,found,2025-02-01,data/raw/images/found/found_rugby_ball_01.jpg,0
+124,Rugby Ball,A small brown match rugby ball with a Generic brand label.,rugby_ball,found,2025-02-27,data/raw/images/found/found_rugby_ball_02.jpg,0
+125,Rugby Ball,A grey rugby ball with a slightly deflated feel and mud stains.,rugby_ball,found,2025-01-07,data/raw/images/found/found_rugby_ball_03.jpg,0
+126,Rugby Boots,A white pair of rugby boots with one missing stud and mud on the soles.,rugby_boots,found,2025-07-26,data/raw/images/found/found_rugby_boots_01.jpg,0
+127,Rugby Boots,A pair of white Lenovo rugby boots with reinforced toe cap.,rugby_boots,found,2025-07-20,data/raw/images/found/found_rugby_boots_02.jpg,0
+128,Rugby Boots,A pair of Huawei white rugby boots size 7 with ankle padding.,rugby_boots,found,2025-03-15,data/raw/images/found/found_rugby_boots_03.jpg,0
+129,Rugby Boots,A size 7 pair of white rugby boots with high ankle support.,rugby_boots,found,2025-08-16,data/raw/images/found/found_rugby_boots_04.jpg,0
+130,Rugby Boots,A pair of white rugby boots with metal screw-in studs.,rugby_boots,found,2025-02-20,data/raw/images/found/found_rugby_boots_05.jpg,0
+131,Sneakers,A size 8 pair of pink Huawei sneakers with a velcro strap and reflective strip.,sneakers,found,2025-04-26,data/raw/images/found/found_sneakers_01.jpg,0
+132,Sneakers,A pair of white Puma sneakers size 10 with white rubber soles.,sneakers,found,2025-05-04,data/raw/images/found/found_sneakers_010.jpg,0
+133,Sneakers,A size 7 pair of white Lenovo sneakers with a velcro strap and reflective strip.,sneakers,found,2025-09-20,data/raw/images/found/found_sneakers_011.jpg,0
+134,Sneakers,A worn pair of white sneakers with a Lenovo logo stitched on the side.,sneakers,found,2025-02-09,data/raw/images/found/found_sneakers_02.jpg,0
+135,Sneakers,A Reebok pair of pink running sneakers with mesh upper and cushioned insole.,sneakers,found,2025-03-12,data/raw/images/found/found_sneakers_03.jpg,0
+136,Sneakers,A pair of white HP sneakers size 10 with white rubber soles.,sneakers,found,2025-04-13,data/raw/images/found/found_sneakers_04.jpg,0
+137,Sneakers,A pair of white canvas sneakers with lace-up front and flat sole.,sneakers,found,2025-04-11,data/raw/images/found/found_sneakers_05.jpg,0
+138,Sneakers,A worn pair of black sneakers with a Lenovo logo stitched on the side.,sneakers,found,2025-06-16,data/raw/images/found/found_sneakers_06.jpg,0
+139,Sneakers,A pair of white Generic sneakers size 9 with white rubber soles.,sneakers,found,2025-05-21,data/raw/images/found/found_sneakers_07.jpg,0
+140,Sneakers,A size 6 pair of white Samsung sneakers with a velcro strap and reflective strip.,sneakers,found,2025-02-19,data/raw/images/found/found_sneakers_08.jpg,0
+141,Sneakers,A pair of white canvas sneakers with lace-up front and flat sole.,sneakers,found,2025-02-11,data/raw/images/found/found_sneakers_09.jpg,0
+142,Soccer Ball,A brown match soccer ball with grass stains and worn surface.,soccer_ball,found,2025-09-18,data/raw/images/found/found_soccer_ball_01.jpg,0
+143,Soccer Ball,A Nike white soccer ball slightly deflated with scuff marks.,soccer_ball,found,2025-09-14,data/raw/images/found/found_soccer_ball_02.jpg,0
+144,Suitcase,A grey hard-shell suitcase with four spinner wheels and a combination lock.,suitcase,found,2025-09-03,data/raw/images/found/found_suitcase_01.jpg,0
+145,Suitcase,A small grey rolling suitcase with a TSA-approved combination lock.,suitcase,found,2025-02-15,data/raw/images/found/found_suitcase_02.jpg,0
+146,Suitcase,A white travel suitcase with a luggage tag and name label attached.,suitcase,found,2025-06-10,data/raw/images/found/found_suitcase_03.jpg,0
+147,Suitcase,A medium white rolling suitcase with a TSA-approved combination lock.,suitcase,found,2025-07-12,data/raw/images/found/found_suitcase_04.jpg,0
+148,Suitcase,A white fabric suitcase with a Huawei logo tag and two front zip pockets.,suitcase,found,2025-09-24,data/raw/images/found/found_suitcase_05.jpg,0
+149,Wallet,A large grey zip-around wallet with wrist strap attachment.,wallet,found,2025-03-10,data/raw/images/found/found_wallet_01.jpg,0
+150,Wallet,A black wallet found containing a student ID card and some coins.,wallet,found,2025-02-03,data/raw/images/found/found_wallet_02.jpg,0
+151,Wallet,A white leather bifold wallet with multiple card slots and a note compartment.,wallet,found,2025-05-21,data/raw/images/found/found_wallet_03.jpg,0
+152,Wallet,A white wallet found containing a student ID card and some coins.,wallet,found,2025-03-19,data/raw/images/found/found_wallet_04.jpg,0
+153,Water Bottle,A pink transparent water bottle with a screw-on cap and measurement markings.,water_bottle,found,2025-02-11,data/raw/images/found/found_water_bottle_01.jpg,0
+154,Water Bottle,A grey plastic water bottle with a flip-top sports lid.,water_bottle,found,2025-04-26,data/raw/images/found/found_water_bottle_010.jpg,0
+155,Water Bottle,A white transparent water bottle with a screw-on cap and measurement markings.,water_bottle,found,2025-03-03,data/raw/images/found/found_water_bottle_02.jpg,0
+156,Water Bottle,A black plastic water bottle with a flip-top sports lid.,water_bottle,found,2025-03-28,data/raw/images/found/found_water_bottle_03.jpg,0
+157,Water Bottle,A grey plastic water bottle with a flip-top sports lid.,water_bottle,found,2025-01-23,data/raw/images/found/found_water_bottle_04.jpg,0
+158,Water Bottle,A white gym water bottle with a Reebok logo and minor dents on the side.,water_bottle,found,2025-07-22,data/raw/images/found/found_water_bottle_05.jpg,0
+159,Water Bottle,A white gym water bottle with a Huawei logo and minor dents on the side.,water_bottle,found,2025-01-01,data/raw/images/found/found_water_bottle_06.jpg,0
+160,Water Bottle,A white plastic water bottle with a flip-top sports lid.,water_bottle,found,2025-07-12,data/raw/images/found/found_water_bottle_07.jpg,0
+161,Water Bottle,A Generic white stainless steel insulated water bottle 500ml capacity.,water_bottle,found,2025-06-06,data/raw/images/found/found_water_bottle_08.jpg,0
+162,Water Bottle,A small white water bottle with a carry handle and built-in straw.,water_bottle,found,2025-04-12,data/raw/images/found/found_water_bottle_09.jpg,0
+163,Wrist Watch,A grey wrist watch with a leather strap and classic round face.,wrist_watch,found,2025-06-27,data/raw/images/found/found_wrist_watch_01.jpg,0
+164,Wrist Watch,A white analog watch with a stainless steel bracelet and Adidas logo on the face.,wrist_watch,found,2025-01-24,data/raw/images/found/found_wrist_watch_010.jpg,0
+165,Wrist Watch,A Lenovo white digital watch with a rubber sports strap.,wrist_watch,found,2025-01-08,data/raw/images/found/found_wrist_watch_02.jpg,0
+166,Wrist Watch,A black watch with a large face and a cracked crystal glass.,wrist_watch,found,2025-03-17,data/raw/images/found/found_wrist_watch_03.jpg,0
+167,Wrist Watch,A Puma white digital watch with a rubber sports strap.,wrist_watch,found,2025-04-15,data/raw/images/found/found_wrist_watch_04.jpg,0
+168,Wrist Watch,A Adidas brown digital watch with a rubber sports strap.,wrist_watch,found,2025-04-01,data/raw/images/found/found_wrist_watch_05.jpg,0
+169,Wrist Watch,A Adidas grey digital watch with a rubber sports strap.,wrist_watch,found,2025-05-13,data/raw/images/found/found_wrist_watch_06.jpg,0
+170,Wrist Watch,A grey analog watch with a stainless steel bracelet and Reebok logo on the face.,wrist_watch,found,2025-07-17,data/raw/images/found/found_wrist_watch_07.jpg,0
+171,Wrist Watch,A grey analog watch with a stainless steel bracelet and Samsung logo on the face.,wrist_watch,found,2025-07-06,data/raw/images/found/found_wrist_watch_08.jpg,0
+172,Wrist Watch,A Samsung black sports watch with a chronograph and date display.,wrist_watch,found,2025-05-13,data/raw/images/found/found_wrist_watch_09.jpg,0

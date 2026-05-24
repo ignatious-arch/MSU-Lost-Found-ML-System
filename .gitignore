@@ -1,0 +1,10 @@
+venv310/
+__pycache__/
+*.pkl
+*.pyc
+*.pyo
+config/config.yaml
+data/raw/images/
+.env
+*.log
+.vscode/
